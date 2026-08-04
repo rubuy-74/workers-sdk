@@ -1,0 +1,19 @@
+packages/miniflare/test/plugins/workflows/index.spec.ts
+  s_4e9b80533b0ef3::t_7b982661121d9e 333-402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "3031e781b380c6d30c00a7cc8baaa121b378209c",
+  "prompts": {},
+  "sessions": {
+    "s_4e9b80533b0ef3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_038d5b49bffeS61GV13lahiO00",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Rubem Neto <rubem@cloudflare.com>"
+    }
+  }
+}
